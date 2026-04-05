@@ -13,7 +13,7 @@ export default function Home() {
         {/* 💡 3. イラスト部分：Framer Motionの motion.div に置き換え */}
         <motion.div
           className="relative w-[300px] h-[400px] mx-auto sm:mx-0"
-          initial={{ rotate: 3, y: 0 }} // 最初は3度傾いている
+          initial={{ rotate: 5, y: 0 }} // 最初は3度傾いている
           whileHover={{
             y: [-20, 0, -10, 0],       // 跳ねる動き
             rotate: [3, -3, 3, 0],     // 揺れる動き
@@ -39,7 +39,7 @@ export default function Home() {
             Hello!! I'm Greenqiqi!
           </h1>
           <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Welcome to my digital art gallery. Hover over the image to see it bounce!
+            Welcome to my page. Have hun!
           </p>
         </div>
 
