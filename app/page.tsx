@@ -35,7 +35,7 @@ export default function Home() {
 
         {/* 4. 自己紹介テキスト部分（ここはそのまま活かします） */}
         <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left mt-10">
-          <h1 className="max-w-xs text-4xl font-black leading-10 tracking-tight text-black dark:text-zinc-50">
+          <h1 className="max-w-xs text-5xl font-black leading-10 tracking-tight text-black dark:text-zinc-50">
             Hello!! I'm Greenqiqi!
           </h1>
           <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
